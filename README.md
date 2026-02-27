@@ -1,6 +1,6 @@
 # Mapa-de-Habilidades
 
-# 🧠 Mapa de Habilidades – Elisabete Bezerra de Azevedo
+# 🧠 Mapa de Habilidades 
 
 Este documento contém as três etapas do exercício solicitado:  
 1. Inventário de habilidades  
